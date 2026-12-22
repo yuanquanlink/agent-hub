@@ -1,6 +1,6 @@
 # Personal Agent Hub
 
-[![Stars](https://img.shields.io/github/stars/yuanquanlink/agent-hub?style=flat-square&color=f59e0b)](https://github.com/yuanquanlink/agent-hub/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](LICENSE) [![Issues](https://img.shields.io/github/issues/yuanquanlink/agent-hub?style=flat-square&color=3b82f6)](https://github.com/yuanquanlink/agent-hub/issues) [![Local-First](https://img.shields.io/badge/Architecture-Local--First-0f766e?style=flat-square)]()
+[![CI](https://github.com/yuanquanlink/agent-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/yuanquanlink/agent-hub/actions/workflows/ci.yml) [![Stars](https://img.shields.io/github/stars/yuanquanlink/agent-hub?style=flat-square&color=f59e0b)](https://github.com/yuanquanlink/agent-hub/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](LICENSE) [![Issues](https://img.shields.io/github/issues/yuanquanlink/agent-hub?style=flat-square&color=3b82f6)](https://github.com/yuanquanlink/agent-hub/issues) [![Local-First](https://img.shields.io/badge/Architecture-Local--First-0f766e?style=flat-square)]()
 
 ## Task Pipeline Architecture
 
