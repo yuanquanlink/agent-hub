@@ -1,5 +1,19 @@
 # Personal Agent Hub
 
+[![Stars](https://img.shields.io/github/stars/yuanquanlink/agent-hub?style=flat-square&color=f59e0b)](https://github.com/yuanquanlink/agent-hub/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](LICENSE) [![Issues](https://img.shields.io/github/issues/yuanquanlink/agent-hub?style=flat-square&color=3b82f6)](https://github.com/yuanquanlink/agent-hub/issues) [![Local-First](https://img.shields.io/badge/Architecture-Local--First-0f766e?style=flat-square)]()
+
+## Task Pipeline Architecture
+
+```mermaid
+flowchart LR
+    S[GitHub Releases / Local Git / Markdown] --> I[(SQLite Inbox<br/>Dedup Key)]
+    I --> R[Lease-based Parallel Review<br/>Pi / DSH / Super-Agent]
+    R --> O[Outbox Approval Gate<br/>SHA-256 Verification]
+    O -->|Approve| A[Local Archive + Audit Log]
+    O -->|Reject| L[Audit History]
+```
+
+
 > A **local-first multi-engine AI Agent task hub** with SQLite Inbox/Outbox, lease-based parallel review, SHA-256 artifact approval gates, and a localhost dashboard (`127.0.0.1:8765`).
 
 > **Sanitized Public Release**: Runtime state (`state/`, `local-data/`), private inputs/outputs, and machine-specific paths have been removed.
