@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@involvex/super-agent-cli": "0.0.94"
+  }
+}

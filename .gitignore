@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+node_modules/
+state/
+runtime/
+data/
+*.db
+*.db-*
+*.sqlite*
+*.log
+.local/
+local-data/
+/cli/
+/engines/dsh-smoke-home/
