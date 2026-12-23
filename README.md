@@ -68,3 +68,31 @@ Super-Agent 0.0.94 上游无界面实现默认许可所有工具操作，且 `--
 - 隔离数据库使用 Pi 1.5.0 的真实上游发布。通过 HTTP 批准后归档，交付 SHA-256 为 `0f7e6ae78764985618a5a729f1122c5c7398d9f494c50dd213361cf7f26a9b0b`。审批前执行器无法领取归档任务。
 - 5 项任务中心测试通过。DSH 与 Super-Agent 独立模型诊断成功，未产生工具调用。可从项目根目录执行 `python engines/dsh/verify_dsh.py` 与 `python engines/super-agent/probe.py` 复核。
 - Windows 已接受正式 Outbox 的第一次通知请求。尚未验证使用者已看到通知。
+
+# README 链接建议
+
+> agent-hub 目前没有未合并的升级 PR。下面的内容可以加到现有 README 的「已验证及待接入」之后、「迁移和维护」之前。
+
+```markdown
+## 开发历程
+
+个人 Agent Hub 在 2026-11-06 下午完成开源调研、实现和真实环境验收，当天标记为 v0.1.0。之后后台服务持续巡检公开 GitHub 发布，12-04 至 12-05 迁移到新的工作目录，2026-12-22 以脱敏形式公开发布并加上 CI。
+
+- [逐阶段开发历程](docs/development-history.md)
+
+**设计文档**
+
+- [架构与权限](docs/design/architecture-and-permissions.md)
+- [开源调研与选型摘要](docs/design/open-source-research.md)
+
+**验证记录**
+
+- [验证记录](docs/verification/verification-notes.md)
+
+**有意思的小部分**
+
+- [Inbox / Outbox 与 SHA-256 审批门](docs/parts/inbox-outbox-approval-gate.md)
+- [租约式并行审阅](docs/parts/lease-based-parallel-review.md)
+- [引擎适配：Pi、DSH 与 Super-Agent](docs/parts/engine-adapters.md)
+- [待批通知](docs/parts/notifications.md)
+```
