@@ -1,3 +1,5 @@
+> **The One 系列**：本仓库为 The One 体系成员，相关仓库：[the-one-life](https://github.com/yuanquanlink/the-one-life) · [the-one-mobile](https://github.com/yuanquanlink/the-one-mobile) · [the-one-dsh-plugins](https://github.com/yuanquanlink/the-one-dsh-plugins) · [genesis-os](https://github.com/yuanquanlink/genesis-os)。
+
 # Personal Agent Hub
 
 [![CI](https://github.com/yuanquanlink/agent-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/yuanquanlink/agent-hub/actions/workflows/ci.yml) [![Stars](https://img.shields.io/github/stars/yuanquanlink/agent-hub?style=flat-square&color=f59e0b)](https://github.com/yuanquanlink/agent-hub/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](LICENSE) [![Issues](https://img.shields.io/github/issues/yuanquanlink/agent-hub?style=flat-square&color=3b82f6)](https://github.com/yuanquanlink/agent-hub/issues) [![Local-First](https://img.shields.io/badge/Architecture-Local--First-0f766e?style=flat-square)]()
